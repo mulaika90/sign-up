@@ -1,0 +1,40 @@
+.box{
+height: 300px;
+border: 2px solid white;
+color: rgb(255, 68, 0);
+background-color: rgb(164, 250, 221);
+margin-top: 70px;
+width: 700px;
+margin-left: 200px;
+}
+.colu{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.label{
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+#userName{
+    width: 300px;
+    padding: 10px;
+            border: 2px solid rgb(192, 245, 228);
+
+}
+#password{
+     width: 300px;
+    padding: 10px;
+            border: 2px solid rgb(192, 245, 228);
+   
+}
+.btner{
+    margin-top: 20px;
+    background-color: rgb(164, 255, 225);
+    border: 2px solid white;
+    color: white;
+    padding: 5px;
+    border-radius: 6px;
+    width: 80px;
+}
